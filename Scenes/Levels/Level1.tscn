@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://cr0bypaxlwu36"]
+
+[ext_resource type="Script" uid="uid://cqpwwm7vqyb3g" path="res://Scripts/Levels/main.gd" id="1_5jgm0"]
+[ext_resource type="PackedScene" uid="uid://b20ny1bdgrf8r" path="res://Scenes/Tools/spoon.tscn" id="3_kri6y"]
+[ext_resource type="PackedScene" uid="uid://bpav0g1s3bqq0" path="res://Scenes/Ingrediants/egg.tscn" id="4_4d3fe"]
+[ext_resource type="PackedScene" uid="uid://bbn1ctnxrh7gf" path="res://Scenes/Products/mincepie.tscn" id="5_3ipdw"]
+
+[node name="Main" type="Node" unique_id=1440307693]
+script = ExtResource("1_5jgm0")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1649302469]
+
+[node name="Spoon" parent="." unique_id=277078206 instance=ExtResource("3_kri6y")]
+position = Vector2(172, 317)
+
+[node name="Egg" parent="." unique_id=1621296120 instance=ExtResource("4_4d3fe")]
+position = Vector2(554, 333)
+
+[node name="Label" type="Label" parent="Egg" unique_id=623154251]
+offset_left = -32.0
+offset_top = -56.0
+offset_right = 49.0
+offset_bottom = -33.0
+text = "Ingrediant"
+
+[node name="MincePie" parent="." unique_id=2028661522 instance=ExtResource("5_3ipdw")]
+position = Vector2(886, 340)
+
+[node name="Label" type="Label" parent="MincePie" unique_id=165012541]
+offset_left = -32.0
+offset_top = -94.0
+offset_right = 29.0
+offset_bottom = -71.0
+text = "Product"

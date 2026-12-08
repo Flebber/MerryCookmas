@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dsisrj01bvb5a"]
+
+[ext_resource type="Script" uid="uid://c1mxwumv18fsk" path="res://Scripts/Components/collision_comp.gd" id="1_e2rj1"]
+
+[node name="CollisionComp" type="Node" unique_id=772518717]
+script = ExtResource("1_e2rj1")

@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://b20ny1bdgrf8r"]
+
+[ext_resource type="Script" uid="uid://dcv34xdbl3ip2" path="res://Scripts/Tools/spoon.gd" id="1_ky2tt"]
+[ext_resource type="PackedScene" uid="uid://dsisrj01bvb5a" path="res://Scenes/Components/collision_comp.tscn" id="1_reg0a"]
+[ext_resource type="PackedScene" uid="uid://bovxvxhtajju" path="res://Scenes/Components/interact_comp.tscn" id="2_ky2tt"]
+[ext_resource type="Texture2D" uid="uid://iofms7tcq34d" path="res://Assets/Sprites/Tools/Spoon_Spritesheet.png" id="2_n1fo6"]
+[ext_resource type="PackedScene" uid="uid://ynr07sgsrhmw" path="res://Scenes/Components/animation_comp.tscn" id="3_n1fo6"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n1fo6"]
+
+[node name="Spoon" type="Area2D" unique_id=277078206 node_paths=PackedStringArray("collision_comp", "interact_comp", "animation_comp", "collision_shape_2d", "sprite_2d", "animation_player")]
+script = ExtResource("1_ky2tt")
+collision_comp = NodePath("CollisionComp")
+interact_comp = NodePath("InteractComp")
+animation_comp = NodePath("AnimationComp")
+collision_shape_2d = NodePath("CollisionShape2D")
+sprite_2d = NodePath("Sprite2D")
+animation_player = NodePath("AnimationPlayer")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=845989478]
+scale = Vector2(1.3031582, 2.3823926)
+shape = SubResource("CapsuleShape2D_n1fo6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=737628147]
+texture_filter = 1
+scale = Vector2(2, 2)
+texture = ExtResource("2_n1fo6")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=916906372]
+
+[node name="CollisionComp" parent="." unique_id=772518717 instance=ExtResource("1_reg0a")]
+
+[node name="InteractComp" parent="." unique_id=2059226242 instance=ExtResource("2_ky2tt")]
+
+[node name="AnimationComp" parent="." unique_id=1619698809 instance=ExtResource("3_n1fo6")]
