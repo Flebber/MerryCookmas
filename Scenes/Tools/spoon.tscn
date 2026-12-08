@@ -23,7 +23,6 @@ shape = SubResource("CapsuleShape2D_n1fo6")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=737628147]
 texture_filter = 1
-scale = Vector2(2, 2)
 texture = ExtResource("2_n1fo6")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=916906372]
