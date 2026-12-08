@@ -8,13 +8,11 @@
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_8etjs"]
 
-[node name="MincePie" type="Area2D" unique_id=2028661522 node_paths=PackedStringArray("collision_comp", "interact_comp", "animation_comp", "collision_shape_2d", "sprite_2d", "animation_player")]
+[node name="MincePie" type="Area2D" unique_id=2028661522 node_paths=PackedStringArray("collision_comp", "interact_comp", "animation_comp", "animation_player")]
 script = ExtResource("1_r060w")
 collision_comp = NodePath("CollisionComp")
 interact_comp = NodePath("InteractComp")
 animation_comp = NodePath("AnimationComp")
-collision_shape_2d = NodePath("CollisionShape2D")
-sprite_2d = NodePath("Sprite2D")
 animation_player = NodePath("AnimationPlayer")
 
 [node name="CollisionComp" parent="." unique_id=772518717 instance=ExtResource("1_5y0gu")]

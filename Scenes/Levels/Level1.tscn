@@ -13,6 +13,13 @@ script = ExtResource("1_5jgm0")
 [node name="Spoon" parent="." unique_id=277078206 instance=ExtResource("3_kri6y")]
 position = Vector2(172, 317)
 
+[node name="Label2" type="Label" parent="Spoon" unique_id=244745517]
+offset_left = -32.0
+offset_top = -69.0
+offset_right = 49.0
+offset_bottom = -46.0
+text = "Tool"
+
 [node name="Egg" parent="." unique_id=1621296120 instance=ExtResource("4_4d3fe")]
 position = Vector2(554, 333)
 
