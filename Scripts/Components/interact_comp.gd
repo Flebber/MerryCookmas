@@ -41,10 +41,12 @@ func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("click"):
 		is_mouse_grabbing = true
 		object_grabbed.emit(parent)
+		GameManager.currentGrabbedObj = parent
 
 	if event.is_action_released("click") and is_mouse_grabbing == true:
 		is_mouse_grabbing = false
 		object_released.emit(parent)
+		GameManager.currentGrabbedObj = null
 
 func grabbed_handler(area : Area2D):
 	if is_mouse_grabbing == false:
@@ -57,6 +59,6 @@ func grabbed_handler(area : Area2D):
 func _process(delta: float) -> void:
 	# Track mouse pos
 	GameManager.mousePos = get_viewport().get_mouse_position()
-
+	print(GameManager.currentGrabbedObj)
 	
 	grabbed_handler(parent)
