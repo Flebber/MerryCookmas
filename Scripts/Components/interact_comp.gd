@@ -49,9 +49,16 @@ func _input(event: InputEvent) -> void:
 		object_released.emit(parent)
 
 func grabbed_handler(area : Area2D):
-	print(area, "is following cursour")
-	
+	if is_mouse_grabbing == false:
+		return
+		
+	if is_mouse_grabbing == true:
+		area.position = mousePos
+
 
 func _process(delta: float) -> void:
+	# Track mouse pos
 	mousePos = get_viewport().get_mouse_position()
-	parent.position = mousePos
+
+	
+	grabbed_handler(parent)
