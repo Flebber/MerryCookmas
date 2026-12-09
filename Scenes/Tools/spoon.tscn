@@ -8,12 +8,12 @@
 [ext_resource type="Script" uid="uid://d03d7okntjqgv" path="res://Scripts/Tools/tool_data.gd" id="6_7djqr"]
 [ext_resource type="Script" uid="uid://cokkjs4poqwvu" path="res://Scripts/Tools/toolDataRes.gd" id="7_o4s11"]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n1fo6"]
-
 [sub_resource type="Resource" id="Resource_7djqr"]
 script = ExtResource("7_o4s11")
 toolName = "Spoon"
 metadata/_custom_type_script = "uid://cokkjs4poqwvu"
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n1fo6"]
 
 [node name="Spoon" type="Area2D" unique_id=277078206 node_paths=PackedStringArray("collision_comp", "interact_comp", "animation_comp", "collision_shape", "sprite", "animation_player")]
 script = ExtResource("1_ky2tt")
@@ -23,10 +23,6 @@ animation_comp = NodePath("AnimationComp")
 collision_shape = NodePath("CollisionShape2D")
 sprite = NodePath("Sprite2D")
 animation_player = NodePath("AnimationPlayer")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=845989478]
-scale = Vector2(1.3031582, 2.3823926)
-shape = SubResource("CapsuleShape2D_n1fo6")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=737628147]
 texture_filter = 1
@@ -44,3 +40,7 @@ texture = ExtResource("2_n1fo6")
 [node name="ToolData" type="Node" parent="." unique_id=759865323]
 script = ExtResource("6_7djqr")
 toolDataRes = SubResource("Resource_7djqr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=845989478]
+scale = Vector2(1.3031582, 2.3823926)
+shape = SubResource("CapsuleShape2D_n1fo6")

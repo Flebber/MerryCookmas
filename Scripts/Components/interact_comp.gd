@@ -23,6 +23,7 @@ func setup():
 	parent.mouse_exited.connect(disable_mouse_collision)
 	
 	object_grabbed.connect(grabbed_handler)
+	object_released.connect(release_handler)
 
 func mouse_collision():
 	is_mouse_hover = true
@@ -40,26 +41,37 @@ func _input(event: InputEvent) -> void:
 
 	if event.is_action_pressed("click"):
 		is_mouse_grabbing = true
-		object_grabbed.emit(parent)
 		GameManager.currentGrabbedObj = parent
-		GameManager.currentGrabbedObj.z_index = 10
+		object_grabbed.emit(parent)
+
+		
 
 	if event.is_action_released("click") and is_mouse_grabbing == true:
 		is_mouse_grabbing = false
 		object_released.emit(parent)
-		GameManager.currentGrabbedObj.z_index = 1
-		GameManager.currentGrabbedObj = null
+
+		
 
 func grabbed_handler(area : Area2D):
 	if is_mouse_grabbing == false:
 		return
 		
 	if is_mouse_grabbing == true:
+		GameManager.currentGrabbedObj.z_index = 10
 		area.position = GameManager.mousePos
 		
-
+func release_handler(area : Area2D):
+	if is_mouse_grabbing == true:
+		return
+		
+	if is_mouse_grabbing == false:
+		var lastMousePos : Vector2 = GameManager.mousePos
+		GameManager.currentGrabbedObj.z_index = 1
+		area.position = lastMousePos
+		
 
 func _process(delta: float) -> void:
+
 	# Track mouse pos
 	GameManager.mousePos = get_viewport().get_mouse_position()
 
