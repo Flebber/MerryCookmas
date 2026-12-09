@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://b20ny1bdgrf8r" path="res://Scenes/Tools/spoon.tscn" id="3_kri6y"]
 [ext_resource type="PackedScene" uid="uid://bpav0g1s3bqq0" path="res://Scenes/Ingrediants/egg.tscn" id="4_4d3fe"]
 [ext_resource type="PackedScene" uid="uid://bbn1ctnxrh7gf" path="res://Scenes/Products/mincepie.tscn" id="5_3ipdw"]
+[ext_resource type="Texture2D" uid="uid://d3hnc6mwttdit" path="res://Assets/Sprites/Env/MainBackground.png" id="5_kri6y"]
 
 [node name="Main" type="Node" unique_id=1440307693]
 script = ExtResource("1_5jgm0")
@@ -11,7 +12,7 @@ script = ExtResource("1_5jgm0")
 [node name="UI" type="CanvasLayer" parent="." unique_id=1649302469]
 
 [node name="Spoon" parent="." unique_id=277078206 instance=ExtResource("3_kri6y")]
-position = Vector2(80, 96)
+position = Vector2(60, 144)
 scale = Vector2(0.5, 0.5)
 
 [node name="Label2" type="Label" parent="Spoon" unique_id=244745517]
@@ -23,7 +24,7 @@ text = "Tool"
 metadata/_edit_use_anchors_ = true
 
 [node name="Egg" parent="." unique_id=1621296120 instance=ExtResource("4_4d3fe")]
-position = Vector2(192, 96)
+position = Vector2(189, 146)
 scale = Vector2(0.5, 0.5)
 
 [node name="Label" type="Label" parent="Egg" unique_id=623154251]
@@ -35,7 +36,7 @@ text = "Ingrediant"
 metadata/_edit_use_anchors_ = true
 
 [node name="MincePie" parent="." unique_id=2028661522 instance=ExtResource("5_3ipdw")]
-position = Vector2(328, 104)
+position = Vector2(307, 146)
 scale = Vector2(0.5, 0.5)
 
 [node name="Label" type="Label" parent="MincePie" unique_id=165012541]
@@ -45,3 +46,9 @@ offset_right = 29.0
 offset_bottom = -71.0
 text = "Product"
 metadata/_edit_use_anchors_ = true
+
+[node name="BG" type="Sprite2D" parent="." unique_id=254601560]
+z_index = -5
+texture_filter = 1
+position = Vector2(192, 108)
+texture = ExtResource("5_kri6y")
