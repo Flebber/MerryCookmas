@@ -16,5 +16,5 @@ func setup():
 
 
 func collision_activated(area):
-	print(area)
+	print(parent, "has collided with" ,area)
 	collided.emit(parent)

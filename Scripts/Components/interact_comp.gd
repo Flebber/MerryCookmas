@@ -8,12 +8,12 @@ var is_mouse_hover : bool = false
 var grabbable : bool = false
 var is_mouse_grabbing : bool = false
 
-var mousePos : Vector2
 
+# Signals which emit the object that user is trying to grab/release
 signal object_grabbed(object : Area2D)
 signal object_released(object : Area2D)
 
-# Called when the node enters the scene tree for the first time.
+# Signals/Failsafes
 func setup():
 	parent = get_parent()
 	
@@ -40,12 +40,10 @@ func _input(event: InputEvent) -> void:
 
 	if event.is_action_pressed("click"):
 		is_mouse_grabbing = true
-		print("You have picked up a ", parent.name)
 		object_grabbed.emit(parent)
 
 	if event.is_action_released("click") and is_mouse_grabbing == true:
 		is_mouse_grabbing = false
-		print("You let go of your favourite ", parent.name)
 		object_released.emit(parent)
 
 func grabbed_handler(area : Area2D):
@@ -53,12 +51,12 @@ func grabbed_handler(area : Area2D):
 		return
 		
 	if is_mouse_grabbing == true:
-		area.position = mousePos
+		area.position = GameManager.mousePos
 
 
 func _process(delta: float) -> void:
 	# Track mouse pos
-	mousePos = get_viewport().get_mouse_position()
+	GameManager.mousePos = get_viewport().get_mouse_position()
 
 	
 	grabbed_handler(parent)

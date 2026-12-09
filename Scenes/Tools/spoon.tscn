@@ -8,11 +8,13 @@
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n1fo6"]
 
-[node name="Spoon" type="Area2D" unique_id=277078206 node_paths=PackedStringArray("collision_comp", "interact_comp", "animation_comp", "animation_player")]
+[node name="Spoon" type="Area2D" unique_id=277078206 node_paths=PackedStringArray("collision_comp", "interact_comp", "animation_comp", "collision_shape", "sprite", "animation_player")]
 script = ExtResource("1_ky2tt")
 collision_comp = NodePath("CollisionComp")
 interact_comp = NodePath("InteractComp")
 animation_comp = NodePath("AnimationComp")
+collision_shape = NodePath("CollisionShape2D")
+sprite = NodePath("Sprite2D")
 animation_player = NodePath("AnimationPlayer")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=845989478]

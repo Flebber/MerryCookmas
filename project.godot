@@ -14,8 +14,14 @@ config/name="MerryCookmas"
 run/main_scene="uid://cr0bypaxlwu36"
 config/features=PackedStringArray("4.7", "Mobile")
 
+[autoload]
+
+GameManager="*uid://b7ee3fe344sxi"
+
 [display]
 
+window/size/viewport_width=384
+window/size/viewport_height=216
 window/size/mode=2
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"

@@ -11,7 +11,8 @@ script = ExtResource("1_5jgm0")
 [node name="UI" type="CanvasLayer" parent="." unique_id=1649302469]
 
 [node name="Spoon" parent="." unique_id=277078206 instance=ExtResource("3_kri6y")]
-position = Vector2(172, 317)
+position = Vector2(80, 96)
+scale = Vector2(0.5, 0.5)
 
 [node name="Label2" type="Label" parent="Spoon" unique_id=244745517]
 offset_left = -32.0
@@ -19,9 +20,11 @@ offset_top = -69.0
 offset_right = 49.0
 offset_bottom = -46.0
 text = "Tool"
+metadata/_edit_use_anchors_ = true
 
 [node name="Egg" parent="." unique_id=1621296120 instance=ExtResource("4_4d3fe")]
-position = Vector2(554, 333)
+position = Vector2(192, 96)
+scale = Vector2(0.5, 0.5)
 
 [node name="Label" type="Label" parent="Egg" unique_id=623154251]
 offset_left = -32.0
@@ -29,9 +32,11 @@ offset_top = -56.0
 offset_right = 49.0
 offset_bottom = -33.0
 text = "Ingrediant"
+metadata/_edit_use_anchors_ = true
 
 [node name="MincePie" parent="." unique_id=2028661522 instance=ExtResource("5_3ipdw")]
-position = Vector2(886, 340)
+position = Vector2(328, 104)
+scale = Vector2(0.5, 0.5)
 
 [node name="Label" type="Label" parent="MincePie" unique_id=165012541]
 offset_left = -32.0
@@ -39,3 +44,4 @@ offset_top = -94.0
 offset_right = 29.0
 offset_bottom = -71.0
 text = "Product"
+metadata/_edit_use_anchors_ = true

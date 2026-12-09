@@ -1,4 +1,5 @@
 extends Node
-class_name GameManager
+
 
 var mousePos : Vector2
+var currentGrabbedObj : Area2D
