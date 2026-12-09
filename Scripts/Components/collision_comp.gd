@@ -16,5 +16,8 @@ func setup():
 
 
 func collision_activated(area):
-	print(parent, "has collided with" ,area)
-	collided.emit(parent)
+	if parent ==  GameManager.currentGrabbedObj:
+		print(parent, "has collided with " ,area)
+		collided.emit(parent)
+	else:
+		return

@@ -59,6 +59,5 @@ func grabbed_handler(area : Area2D):
 func _process(delta: float) -> void:
 	# Track mouse pos
 	GameManager.mousePos = get_viewport().get_mouse_position()
-	print(GameManager.currentGrabbedObj)
-	
+
 	grabbed_handler(parent)
